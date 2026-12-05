@@ -1,0 +1,84 @@
+{
+  "ai": {
+    "enabled": true,
+    "mode": "hybrid",
+    "model": "gpt-6-luna",
+    "timeoutSeconds": 15,
+    "maxRetries": 1,
+    "dailyRequestLimit": 100,
+    "cooldownMinutes": 30,
+    "maxInputChars": 16000,
+    "maxOutputTokens": 1200,
+    "maxCandidates": 12
+  },
+  "reminders": {
+    "firstDays": 7,
+    "noResponseDays": 30,
+    "autoClose": false
+  },
+  "statuses": [
+    "Needs Triage",
+    "Under Investigation",
+    "Confirmed",
+    "In Progress",
+    "Needs Testing",
+    "Fixed",
+    "Under Review",
+    "Planned",
+    "Needs More Discussion",
+    "Cannot Reproduce"
+  ],
+  "outcomes": [
+    "Resolved",
+    "Works As Intended",
+    "Won't Fix",
+    "Duplicate"
+  ],
+  "priorities": [
+    "Priority: Critical",
+    "Priority: High",
+    "Priority: Medium",
+    "Priority: Low"
+  ],
+  "platforms": [
+    "Android",
+    "Windows",
+    "Linux",
+    "iOS / iPadOS",
+    "Other Platform"
+  ],
+  "categories": [
+    "Crash",
+    "Performance",
+    "Graphics",
+    "Gameplay",
+    "Animation",
+    "Character & Clothing",
+    "UI / UX",
+    "Audio",
+    "Save Data",
+    "Compatibility",
+    "Maps & Environments",
+    "Controls",
+    "Platform Support",
+    "Other"
+  ],
+  "categoryMap": {
+    "Crash / Freeze / Startup": "Crash",
+    "Performance": "Performance",
+    "Graphics / Rendering": "Graphics",
+    "Gameplay": "Gameplay",
+    "Animation": "Animation",
+    "Character Models / Clothing / Textures": "Character & Clothing",
+    "Character Models / Clothing": "Character & Clothing",
+    "UI / Input": "UI / UX",
+    "UI / UX": "UI / UX",
+    "Audio": "Audio",
+    "Save Data": "Save Data",
+    "Compatibility": "Compatibility",
+    "Maps / Environments": "Maps & Environments",
+    "Controls / Accessibility": "Controls",
+    "Platform Support": "Platform Support",
+    "Other": "Other"
+  }
+}

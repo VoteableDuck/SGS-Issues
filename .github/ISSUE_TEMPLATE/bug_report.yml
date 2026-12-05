@@ -1,0 +1,161 @@
+name: "Bug Report"
+description: "Report an issue encountered in an SGS test build."
+title: "[Bug] "
+labels:
+  - "bug"
+body:
+  -
+    type: "markdown"
+    attributes:
+      value: "Thank you for testing SGS! Submit a separate report for each unrelated problem. Never share sensitive data."
+  -
+    type: "input"
+    id: "build-version"
+    attributes:
+      label: "Test Build Version"
+      description: "Specify the exact build or package filename."
+      placeholder: "Build version / package filename"
+    validations:
+      required: true
+  -
+    type: "dropdown"
+    id: "platform"
+    attributes:
+      label: "Platform"
+      description: "Which platform is affected?"
+      options:
+        - "Android"
+        - "Windows"
+        - "Linux"
+        - "iOS / iPadOS"
+        - "Other"
+    validations:
+      required: true
+  -
+    type: "dropdown"
+    id: "category"
+    attributes:
+      label: "Issue Category"
+      description: "Choose the closest category."
+      options:
+        - "Crash / Freeze / Startup"
+        - "Performance"
+        - "Graphics / Rendering"
+        - "Gameplay"
+        - "Animation"
+        - "Character Models / Clothing / Textures"
+        - "UI / Input"
+        - "Audio"
+        - "Save Data"
+        - "Compatibility"
+        - "Other"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "system-information"
+    attributes:
+      label: "Device and System Information"
+      description: "Include your device model and OS version; hardware details if known."
+      placeholder: "Device:\nOS version:\nCPU / SoC:\nGPU:\nRAM:"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "description"
+    attributes:
+      label: "Issue Description"
+      description: "Describe what happened."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "reproduction"
+    attributes:
+      label: "Steps to Reproduce"
+      description: "If reproduction is unknown, describe what you were doing when the issue occurred."
+      placeholder: "1.\n2.\n3."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "expected-behavior"
+    attributes:
+      label: "Expected Behavior"
+      description: "Describe what should have happened."
+    validations:
+      required: true
+  -
+    type: "dropdown"
+    id: "frequency"
+    attributes:
+      label: "Reproduction Frequency"
+      description: "How often does it occur?"
+      options:
+        - "Every time"
+        - "Frequently"
+        - "Occasionally"
+        - "Only once"
+        - "Unknown"
+    validations:
+      required: true
+  -
+    type: "dropdown"
+    id: "regression"
+    attributes:
+      label: "Did this issue occur in previous builds?"
+      description: "Select whether the issue was present in earlier builds."
+      options:
+        - "No — earlier builds worked"
+        - "Yes — earlier builds were also affected"
+        - "Not tested / Unknown"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "graphics-information"
+    attributes:
+      label: "Graphics and Performance Information"
+      description: "Recommended for rendering or performance problems. Include only details you know."
+      placeholder: "Graphics API:\nQuality preset:\nResolution:\nAverage FPS:\nRelevant settings:"
+    validations:
+      required: false
+  -
+    type: "textarea"
+    id: "attachments"
+    attributes:
+      label: "Screenshots, Videos, and Logs"
+      description: "Attach relevant screenshots, recordings or sanitized logs. Do not upload private files."
+    validations:
+      required: false
+  -
+    type: "textarea"
+    id: "additional-information"
+    attributes:
+      label: "Additional Information"
+      description: "Provide other context, including the last working version if known."
+    validations:
+      required: false
+  -
+    type: "dropdown"
+    id: "ai-consent"
+    attributes:
+      label: "AI Processing"
+      description: "Allow sanitized excerpts of your public issue text to be processed by OpenAI for triage. Declining does not affect normal review."
+      options:
+        - "Allow AI-assisted analysis"
+        - "Do not use AI"
+    validations:
+      required: true
+  -
+    type: "checkboxes"
+    id: "checklist"
+    attributes:
+      label: "Checklist"
+      options:
+        -
+          label: "I have checked for existing reports of this issue."
+          required: true
+        -
+          label: "I have removed personal or sensitive information from the report and attachments."
+          required: true

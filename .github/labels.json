@@ -1,0 +1,252 @@
+[
+  {
+    "name": "bug",
+    "color": "D73A4A",
+    "description": "A reported defect."
+  },
+  {
+    "name": "enhancement",
+    "color": "A2EEEF",
+    "description": "A feature request or improvement."
+  },
+  {
+    "name": "Needs Triage",
+    "color": "FBCA04",
+    "description": "Awaiting initial maintainer review."
+  },
+  {
+    "name": "Under Investigation",
+    "color": "0052CC",
+    "description": "The issue is being investigated."
+  },
+  {
+    "name": "Confirmed",
+    "color": "1D76DB",
+    "description": "The reported issue has been verified."
+  },
+  {
+    "name": "In Progress",
+    "color": "0969DA",
+    "description": "A fix or improvement is being developed."
+  },
+  {
+    "name": "Needs Testing",
+    "color": "006B75",
+    "description": "Further testing or verification is required."
+  },
+  {
+    "name": "Fixed",
+    "color": "0E8A16",
+    "description": "A fix is implemented; release or verification may be pending."
+  },
+  {
+    "name": "Under Review",
+    "color": "D4C5F9",
+    "description": "The suggestion is being evaluated."
+  },
+  {
+    "name": "Planned",
+    "color": "7057FF",
+    "description": "The change is planned for future development."
+  },
+  {
+    "name": "Needs More Discussion",
+    "color": "FEF2C0",
+    "description": "Further discussion is required."
+  },
+  {
+    "name": "Cannot Reproduce",
+    "color": "B60205",
+    "description": "The reported issue could not be reproduced."
+  },
+  {
+    "name": "Resolved",
+    "color": "2DA44E",
+    "description": "The issue has been addressed."
+  },
+  {
+    "name": "Works As Intended",
+    "color": "5319E7",
+    "description": "The behavior is intentional."
+  },
+  {
+    "name": "Won't Fix",
+    "color": "6E7781",
+    "description": "The issue or request will not be addressed."
+  },
+  {
+    "name": "Duplicate",
+    "color": "CFD3D7",
+    "description": "Duplicates another issue."
+  },
+  {
+    "name": "Waiting for Response",
+    "color": "FBCA04",
+    "description": "Awaiting a response from the reporter."
+  },
+  {
+    "name": "Missing Information",
+    "color": "D93F0B",
+    "description": "Additional information is required."
+  },
+  {
+    "name": "Response Received",
+    "color": "C2E0C6",
+    "description": "The original reporter has responded."
+  },
+  {
+    "name": "No Response",
+    "color": "D4C5F9",
+    "description": "The reporter has not responded within the configured period."
+  },
+  {
+    "name": "Reopen Requested",
+    "color": "E4E669",
+    "description": "The original reporter has requested further review."
+  },
+  {
+    "name": "AI Reviewed",
+    "color": "BFD4F2",
+    "description": "AI-assisted analysis has been completed."
+  },
+  {
+    "name": "AI Disabled",
+    "color": "CFD3D7",
+    "description": "AI processing is disabled for this issue."
+  },
+  {
+    "name": "Potential Duplicate",
+    "color": "FEF2C0",
+    "description": "Possibly related to an existing report; human review required."
+  },
+  {
+    "name": "Needs Manual Review",
+    "color": "FBCA04",
+    "description": "Requires further human review."
+  },
+  {
+    "name": "Potential Regression",
+    "color": "E99695",
+    "description": "Possible regression, not yet verified."
+  },
+  {
+    "name": "Regression",
+    "color": "D93F0B",
+    "description": "Reported regression from an earlier build."
+  },
+  {
+    "name": "Crash",
+    "color": "B60205",
+    "description": "Issue category: Crash."
+  },
+  {
+    "name": "Performance",
+    "color": "E99695",
+    "description": "Issue category: Performance."
+  },
+  {
+    "name": "Graphics",
+    "color": "1D76DB",
+    "description": "Issue category: Graphics."
+  },
+  {
+    "name": "Gameplay",
+    "color": "0E8A16",
+    "description": "Issue category: Gameplay."
+  },
+  {
+    "name": "Animation",
+    "color": "C5DEF5",
+    "description": "Issue category: Animation."
+  },
+  {
+    "name": "Character & Clothing",
+    "color": "D4C5F9",
+    "description": "Issue category: Character & Clothing."
+  },
+  {
+    "name": "UI / UX",
+    "color": "BFD4F2",
+    "description": "Issue category: UI / UX."
+  },
+  {
+    "name": "Audio",
+    "color": "006B75",
+    "description": "Issue category: Audio."
+  },
+  {
+    "name": "Save Data",
+    "color": "D93F0B",
+    "description": "Issue category: Save Data."
+  },
+  {
+    "name": "Compatibility",
+    "color": "FBCA04",
+    "description": "Issue category: Compatibility."
+  },
+  {
+    "name": "Maps & Environments",
+    "color": "C2E0C6",
+    "description": "Issue category: Maps & Environments."
+  },
+  {
+    "name": "Controls",
+    "color": "5319E7",
+    "description": "Issue category: Controls."
+  },
+  {
+    "name": "Platform Support",
+    "color": "7057FF",
+    "description": "Issue category: Platform Support."
+  },
+  {
+    "name": "Other",
+    "color": "CFD3D7",
+    "description": "Issue category: Other."
+  },
+  {
+    "name": "Android",
+    "color": "C2E0C6",
+    "description": "Affected platform: Android."
+  },
+  {
+    "name": "Windows",
+    "color": "C2E0C6",
+    "description": "Affected platform: Windows."
+  },
+  {
+    "name": "Linux",
+    "color": "C2E0C6",
+    "description": "Affected platform: Linux."
+  },
+  {
+    "name": "iOS / iPadOS",
+    "color": "C2E0C6",
+    "description": "Affected platform: iOS / iPadOS."
+  },
+  {
+    "name": "Other Platform",
+    "color": "C2E0C6",
+    "description": "Affected platform: Other Platform."
+  },
+  {
+    "name": "Priority: Critical",
+    "color": "B60205",
+    "description": "Maintainer-assigned critical priority."
+  },
+  {
+    "name": "Priority: High",
+    "color": "D93F0B",
+    "description": "Maintainer-assigned high priority."
+  },
+  {
+    "name": "Priority: Medium",
+    "color": "FBCA04",
+    "description": "Maintainer-assigned medium priority."
+  },
+  {
+    "name": "Priority: Low",
+    "color": "C2E0C6",
+    "description": "Maintainer-assigned low priority."
+  }
+]
