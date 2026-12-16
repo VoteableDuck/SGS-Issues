@@ -1,0 +1,104 @@
+name: "Feature Request"
+description: "Suggest a new feature or improvement for SGS."
+title: "[Suggestion] "
+labels:
+  - "enhancement"
+body:
+  -
+    type: "markdown"
+    attributes:
+      value: "Thank you for sharing your ideas! Suggestions are evaluated by maintainers and are not guaranteed to be implemented."
+  -
+    type: "dropdown"
+    id: "category"
+    attributes:
+      label: "Suggestion Category"
+      description: "Choose the closest category."
+      options:
+        - "Gameplay"
+        - "Graphics / Rendering"
+        - "Performance"
+        - "Animation"
+        - "Character Models / Clothing"
+        - "UI / UX"
+        - "Audio"
+        - "Maps / Environments"
+        - "Controls / Accessibility"
+        - "Platform Support"
+        - "Other"
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "suggestion"
+    attributes:
+      label: "Feature Description"
+      description: "Describe your proposed feature or improvement."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "motivation"
+    attributes:
+      label: "Motivation and Benefits"
+      description: "Explain the problem this would solve or how it would improve gameplay."
+    validations:
+      required: true
+  -
+    type: "textarea"
+    id: "implementation"
+    attributes:
+      label: "Suggested Implementation"
+      description: "Describe how the feature might work, if you have a specific idea."
+    validations:
+      required: false
+  -
+    type: "textarea"
+    id: "alternatives"
+    attributes:
+      label: "Alternatives Considered"
+      description: "Describe alternative approaches, if any."
+    validations:
+      required: false
+  -
+    type: "textarea"
+    id: "references"
+    attributes:
+      label: "References and Examples"
+      description: "Attach relevant screenshots, concepts, mockups or links."
+    validations:
+      required: false
+  -
+    type: "textarea"
+    id: "additional-information"
+    attributes:
+      label: "Additional Information"
+      description: "Any other useful context."
+    validations:
+      required: false
+  -
+    type: "dropdown"
+    id: "ai-consent"
+    attributes:
+      label: "AI Processing"
+      description: "Allow sanitized excerpts of your public issue text to be processed by OpenAI for triage. Declining does not affect normal review."
+      options:
+        - "Allow AI-assisted analysis"
+        - "Do not use AI"
+    validations:
+      required: true
+  -
+    type: "checkboxes"
+    id: "checklist"
+    attributes:
+      label: "Checklist"
+      options:
+        -
+          label: "I have checked for similar suggestions."
+          required: true
+        -
+          label: "I have removed personal or sensitive information from the report and attachments."
+          required: true
+        -
+          label: "I understand that submitting a suggestion does not guarantee implementation."
+          required: true

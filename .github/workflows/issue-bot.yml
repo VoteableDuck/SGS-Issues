@@ -1,0 +1,44 @@
+name: SGS Issue Bot
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/**'
+      - 'tests/**'
+  issues:
+    types: [opened, edited, labeled, closed, reopened]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: sgs-issue-management
+  queue: max
+
+jobs:
+  manage:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'issue_comment' || !github.event.issue.pull_request) && (github.event_name != 'issue_comment' || github.event.comment.user.type != 'Bot')
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out trusted default branch
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: refs/heads/main
+          persist-credentials: false
+      - name: Test bot
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: node --test tests/*.test.mjs
+      - name: Manage issues
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          SGS_AI_MODE: ${{ vars.SGS_AI_MODE }}
+        run: node .github/scripts/bot.mjs
